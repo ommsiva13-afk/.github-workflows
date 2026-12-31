@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix LumenDeck —Rear-view architectural photograph of a massive custom Indian DJ and event lighting truck parked on a wide paved driveway at dusk. The truck is covered in a dense, multi-tiered silver metal truss rig holding dozens of black moving-head beam lights and a horizontal row of rectangular LED strobe/matrix panels across the top. A red bumper bar reads \"sm audio \"KEEP DISTANCE\" in crisp white capital letters, with a heavy metal rear guard and a yellow license plate reading \"OD 028 T 474\". Warm golden uplighting reflects off the wet stone pavement and surrounding modern glass-and-concrete building with lush tropical plants. Clear pale blue-to-peach twilight sky, ultra-sharp commercial photography, symmetrical framing, natural HDR lighting.",
+  "description": "Interactive 3D stage lighting console and DMX simulator with moving heads, volumetric beams, lasers, LED video wall, CO2 cryo jets, and beat-synced audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
